@@ -131,3 +131,4 @@ This project is licensed under the MIT License.
 
 - GitHub API for providing data access.
 - React and Express for powering the frontend and backend.
+- Done
